@@ -1,0 +1,12 @@
+# Keeps the pinned GitHub Actions current. Waits a week before taking a new release.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
